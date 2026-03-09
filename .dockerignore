@@ -1,0 +1,50 @@
+# ── Environment & Secrets ─────────────────────────────────────────────────────
+.env
+*.env
+
+# ── Python Cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pycache
+
+# ── Virtual Environments ──────────────────────────────────────────────────────
+venv/
+env/
+.venv/
+ENV/
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+route_log.jsonl
+*.log
+*.jsonl
+
+# ── Tests (not needed inside container) ──────────────────────────────────────
+tests.py
+pytest.ini
+.pytest_cache/
+
+# ── Git ───────────────────────────────────────────────────────────────────────
+.git/
+.gitignore
+
+# ── Docker files themselves ───────────────────────────────────────────────────
+Dockerfile
+docker-compose.yml
+docker-compose.override.yml
+.dockerignore
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE files ─────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── README (not needed inside container) ─────────────────────────────────────
+README.md

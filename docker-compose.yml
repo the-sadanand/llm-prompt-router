@@ -1,0 +1,19 @@
+version: "3.9"
+
+services:
+  router:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: prompt-router:latest
+    container_name: prompt_router
+    env_file:
+      - .env
+    volumes:
+      - router_logs:/app/logs
+    stdin_open: true
+    tty: true
+    restart: "no"
+
+volumes:
+  router_logs:
